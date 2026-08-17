@@ -62,14 +62,8 @@ python3 rename_draft.py "/path/to/your/folder"
 ## 环境要求
 
 - macOS + Homebrew（推荐安装方式）
-- 本机已有 `python3`（Homebrew **不会**再强制下载 Python；用系统里现成的即可）
-- 仅使用 Python 标准库，无需额外 pip 依赖
-
-若提示找不到 `python3`，可自行安装：
-
-```bash
-brew install python
-```
+- 需要能运行 `python3`（仅用标准库，无需 pip 依赖）
+- Homebrew 安装时会**自动判断**：本机已有 `python3` 则不再下载；没有才会安装 `python@3`
 
 ## 许可证
 
